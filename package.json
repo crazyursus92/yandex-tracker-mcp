@@ -1,0 +1,27 @@
+{
+  "name": "yandex-tracker-mcp",
+  "version": "1.0.0",
+  "description": "MCP server for Yandex Tracker API",
+  "type": "module",
+  "scripts": {
+    "serve": "tsx src/server.ts",
+    "build": "tsc",
+    "start": "node dist/server.js"
+  },
+  "keywords": [
+    "mcp",
+    "yandex-tracker",
+    "claude"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.26.0",
+    "zod": "^4.3.6",
+    "zod-to-json-schema": "^3.25.1"
+  },
+  "devDependencies": {
+    "@types/node": "^25.3.0",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3"
+  }
+}
